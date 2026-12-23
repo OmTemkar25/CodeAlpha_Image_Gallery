@@ -18,7 +18,7 @@
       <a class="nav-link active" href="#gallery">Explore</a>
       <a class="nav-link" href="#about">About</a>
     </nav>
-    <a class="header-cta" href="#gallery">Discover <span aria-hidden="true">↗</span></a>
+    <div class="header-actions"><button class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme" title="Toggle theme">☼</button><a class="header-cta" href="#gallery">Discover <span aria-hidden="true">↗</span></a></div>
   </header>
 
   <main>
@@ -50,6 +50,12 @@
         <button class="filter-btn" data-filter="nature" aria-pressed="false">Nature</button>
         <button class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture</button>
         <button class="filter-btn" data-filter="travel" aria-pressed="false">Travel</button>
+        <button class="filter-btn favorites-filter" data-filter="favorites" aria-pressed="false">♡ Favorites</button>
+      </div>
+
+      <div class="gallery-tools">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="gallery-search" type="search" placeholder="Search photographs..." aria-label="Search photographs"></label>
+        <label class="sort-box">Sort by <select id="gallery-sort" aria-label="Sort photographs"><option value="default">Featured</option><option value="az">Name: A to Z</option><option value="za">Name: Z to A</option></select></label>
       </div>
 
       <div class="gallery-grid" id="gallery-grid">
@@ -124,6 +130,7 @@
       <img id="lightbox-image" src="" alt="">
       <figcaption><span id="lightbox-title"></span><span id="lightbox-location"></span><span id="lightbox-counter"></span></figcaption>
     </figure>
+    <div class="lightbox-actions"><button id="favorite-toggle" class="lightbox-action" type="button">♡ Save to favorites</button><button id="slideshow-toggle" class="lightbox-action" type="button">▶ Slideshow</button></div>
     <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">›</button>
   </div>
 </body>
