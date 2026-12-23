@@ -5,7 +5,12 @@ A modern, responsive image gallery built with **HTML, CSS and JavaScript** for t
 ## Features
 
 - Responsive gallery layout for desktop, tablet and mobile.
-- Category filters: All work, Nature, Architecture and Travel.
+- Category filters: All work, Nature, Architecture and Travel, with live image counts.
+- Search photographs by title, location or category.
+- Sort photographs alphabetically and discover a random photograph.
+- Light and dark themes with improved colour contrast.
+- Save favourite photographs and view them using the Favorites filter.
+- Automatic slideshow in the lightbox.
 - Interactive lightbox with previous and next navigation.
 - Keyboard controls: Left Arrow, Right Arrow and Escape.
 - Image hover effects and smooth transitions.
