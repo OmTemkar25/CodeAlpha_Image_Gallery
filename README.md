@@ -1,50 +1,63 @@
-# Frame — Creative Image Gallery
+# Frame — A Visual Journal
 
-A modern, responsive image gallery built with **HTML, CSS and JavaScript** for the CodeAlpha Frontend Development Internship.
+**A clean, responsive photography gallery** built with HTML, CSS and vanilla JavaScript for the CodeAlpha Frontend Development Internship.
+
+## Live Demo
+
+🌐 **[View Frame — Live Website](https://omtemkar25.github.io/CodeAlpha_Image_Gallery/)**
+
+## Preview
+
+Frame presents a curated collection of 30 photographs across three themes: Nature, Architecture and Travel. The layout uses an editorial style, restrained colours and responsive image grids.
 
 ## Features
 
-- Responsive gallery layout for desktop, tablet and mobile.
-- Category filters: All work, Nature, Architecture and Travel, with live image counts.
-- Search photographs by title, location or category.
-- Sort photographs alphabetically and discover a random photograph.
-- Light and dark themes with improved colour contrast.
-- Save favourite photographs and view them using the Favorites filter.
-- Automatic slideshow in the lightbox.
-- Interactive lightbox with previous and next navigation.
+- 30 photographs arranged in a responsive gallery.
+- Category filters for Nature, Architecture and Travel.
+- Interactive lightbox with next and previous navigation.
 - Keyboard controls: Left Arrow, Right Arrow and Escape.
+- Light and dark themes with readable colour contrast.
 - Image hover effects and smooth transitions.
-- Accessible button labels and image descriptions.
+- Responsive layout for desktop, tablet and mobile.
+- Accessible labels, image descriptions and visible keyboard focus.
+- Custom SVG favicon.
 
-## Technologies
+## Built With
 
 - HTML5
-- CSS3 (Grid, Flexbox and media queries)
+- CSS3 — Grid, Flexbox, media queries and transitions
 - Vanilla JavaScript
+- Unsplash — photography
 
-## Run locally
+## Run Locally
 
-1. Clone this repository:
+1. Clone the repository:
+
    `git clone https://github.com/OmTemkar25/CodeAlpha_Image_Gallery.git`
+
 2. Open the project folder.
-3. Open `index.html` in your browser, or use the VS Code Live Server extension.
+3. Open `index.html` in a browser, or use the VS Code Live Server extension.
 
-No framework or package installation is required.
+No framework, package installation or build step is required.
 
-## Project structure
+## Project Structure
 
 ```
 CodeAlpha_Image_Gallery/
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
+├── favicon.svg
+├── README.md
+└── .github/
+    └── workflows/
+        └── deploy.yml
 ```
 
-## Image credits
+## Image Credits
 
-Photographs are loaded from [Unsplash](https://unsplash.com/). An internet connection is required to display them.
+Photographs are served from [Unsplash](https://unsplash.com/). An internet connection is required to load the images.
 
-## Internship task
+## Internship Task
 
 CodeAlpha Frontend Development — Task 1: Image Gallery.
