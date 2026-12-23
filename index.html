@@ -46,16 +46,16 @@
       </div>
 
       <div class="filter-bar" role="group" aria-label="Filter photographs">
-        <button class="filter-btn active" data-filter="all" aria-pressed="true">All work <span>12</span></button>
-        <button class="filter-btn" data-filter="nature" aria-pressed="false">Nature</button>
-        <button class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture</button>
-        <button class="filter-btn" data-filter="travel" aria-pressed="false">Travel</button>
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All work <span data-count-for="all">12</span></button>
+        <button class="filter-btn" data-filter="nature" aria-pressed="false">Nature <span data-count-for="nature">4</span></button>
+        <button class="filter-btn" data-filter="architecture" aria-pressed="false">Architecture <span data-count-for="architecture">4</span></button>
+        <button class="filter-btn" data-filter="travel" aria-pressed="false">Travel <span data-count-for="travel">4</span></button>
         <button class="filter-btn favorites-filter" data-filter="favorites" aria-pressed="false">♡ Favorites</button>
       </div>
 
       <div class="gallery-tools">
         <label class="search-box"><span aria-hidden="true">⌕</span><input id="gallery-search" type="search" placeholder="Search photographs..." aria-label="Search photographs"></label>
-        <label class="sort-box">Sort by <select id="gallery-sort" aria-label="Sort photographs"><option value="default">Featured</option><option value="az">Name: A to Z</option><option value="za">Name: Z to A</option></select></label>
+        <div class="gallery-actions"><label class="sort-box">Sort by <select id="gallery-sort" aria-label="Sort photographs"><option value="default">Featured</option><option value="az">Name: A to Z</option><option value="za">Name: Z to A</option></select></label><button class="random-btn" id="random-photo" type="button">✦ Surprise me</button></div>
       </div>
 
       <div class="gallery-grid" id="gallery-grid">
