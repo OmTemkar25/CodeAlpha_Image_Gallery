@@ -54,6 +54,9 @@ function applyFilters() {
   if (sortMode === "az") visibleCards.sort((a, b) => cardKey(a).localeCompare(cardKey(b)));
   if (sortMode === "za") visibleCards.sort((a, b) => cardKey(b).localeCompare(cardKey(a)));
 
+  const grid = document.getElementById("gallery-grid");
+  const hiddenCards = cards.filter((card) => !visibleCards.includes(card));
+  [...visibleCards, ...hiddenCards].forEach((card) => grid.appendChild(card));
   cards.forEach((card) => card.classList.toggle("is-hidden", !visibleCards.includes(card)));
   filterButtons.forEach((button) => {
     const isActive = button.dataset.filter === activeFilter;
