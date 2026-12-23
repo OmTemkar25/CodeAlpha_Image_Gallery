@@ -65,6 +65,10 @@ function applyFilters() {
   });
 
   imageCount.textContent = visibleCards.length;
+  document.querySelectorAll("[data-count-for]").forEach((counter) => {
+    const category = counter.dataset.countFor;
+    counter.textContent = category === "all" ? cards.length : cards.filter((card) => card.dataset.category === category).length;
+  });
   emptyState.hidden = visibleCards.length !== 0;
 }
 
@@ -76,6 +80,15 @@ filterButtons.forEach((button) => {
 });
 searchInput.addEventListener("input", applyFilters);
 sortSelect.addEventListener("change", applyFilters);
+
+document.getElementById("random-photo").addEventListener("click", () => {
+  if (!visibleCards.length) {
+    showToast("No photographs found. Try another search or category.");
+    return;
+  }
+  const randomCard = visibleCards[Math.floor(Math.random() * visibleCards.length)];
+  openLightbox(randomCard);
+});
 
 function showImage(index) {
   if (!visibleCards.length) return;
